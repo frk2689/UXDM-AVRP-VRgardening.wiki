@@ -28,7 +28,7 @@ Other features that could be added later are choosing the weather and different 
 - Unity
 - Cinema 4D, Blender
 
-####Interaction Techniques: <br>
+#### Interaction Techniques: <br>
 - moving the controller (6DOF)
 - button press on the controller
 - walking 
