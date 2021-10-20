@@ -3,7 +3,8 @@ Franziska Kroneck <br>
 Nancy Toth
 
 
-Idea
+### Idea
+
 gardening, watering plants and watching them grow/evolve
 other tasks can be added later on (animals, catching bugs, fishing, interacting with NPCs)
 
