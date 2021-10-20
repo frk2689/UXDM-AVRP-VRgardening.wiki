@@ -23,6 +23,7 @@ Other features that could be added later are choosing the weather and different 
 Hardware: <br>
 - Oculus Rift S
 - Controller
+<br>
 Software: <br>
 - Unity
 - Cinema 4D, Blender
