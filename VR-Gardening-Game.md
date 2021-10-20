@@ -34,6 +34,6 @@ Other features that could be added later are choosing the weather and different 
 - walking 
 
 ### Outline of the planned implementation <br>
-![standard use case](file:///C:/Users/acedo/OneDrive/Documents/THI/Master/AR%20VR/Gardening%20Game/github/standard%20use%20case_s.png)
+
 
 
