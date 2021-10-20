@@ -34,6 +34,6 @@ Other features that could be added later are choosing the weather and different 
 - walking 
 
 ### Outline of the planned implementation <br>
-![standard use case](https://github.com/frk2689/UXDM-AVRP-Project-Gardening/issues/1#issue-1031678703)
+
 
 
