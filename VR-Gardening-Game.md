@@ -28,6 +28,12 @@ Other features that could be added later are choosing the weather and different 
 - Unity
 - Cinema 4D, Blender
 
-outline of the planned implementation (standard usecase)
-- interaction techniques: menu, moving the controller, click
+####Interaction Techniques: <br>
+- moving the controller (6DOF)
+- button press on the controller
+- walking 
+
+### Outline of the planned implementation: <br>
+
+
 
