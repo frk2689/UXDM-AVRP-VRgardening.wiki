@@ -33,7 +33,7 @@ Other features that could be added later are choosing the weather and different 
 - button press on the controller
 - walking 
 
-### Outline of the planned implementation: <br>
+### Outline of the planned implementation <br>
 
 
 
