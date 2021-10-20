@@ -1,6 +1,4 @@
-Gardening VR Game
-
-Team
+### Team
 Franziska Kroneck
 Nancy Toth
 
