@@ -9,20 +9,23 @@ Other features that could be added later are choosing the weather and different 
 ![Animal Crossing](https://media.wired.com/photos/5fa5be20daa25f804cdbd2d9/191:100/w_1280,c_limit/games_culture_anch-fall.jpg)
 ![Stardew Valley](https://www.stardewvalley.net/wp-content/uploads/2018/12/1_1screenshot15.png)
 
-Motivation 
-- many people don’t have a garden (place for a garden) but find it relaxing to take care of 
-   flowers/plants
-- games like Animal Crossing, Stardew Valley are very popular
+### Motivation 
+- creating a relaxing game where players can take care of plants and grow flowers 
+- not everyone has the space for a garden
+- games like Animal Crossing, Stardew Valley are already very popular and could be even more successful in a VR environment
 
-Outcome
+### Outcome
 - relaxing game
-- VR unity game
+- VR Unity game
 
 
-Requirements
+### Requirements
+Hardware: <br>
 - Oculus Rift S
 - Controller
-- Unity, 3D Models
+Software: <br>
+- Unity
+- Cinema 4D, Blender
 
 outline of the planned implementation (standard usecase)
 - interaction techniques: menu, moving the controller, click
