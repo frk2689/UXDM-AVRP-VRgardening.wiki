@@ -20,7 +20,10 @@ Outcome
 
 
 Requirements
+- Oculus Rift S
+- Controller
+- Unity, 3D Models
 
-SW/HW: Controller, VR Headset, tracking?
-interaction techniques: menu, moving the controller, click
 outline of the planned implementation 
+- interaction techniques: menu, moving the controller, click
+
