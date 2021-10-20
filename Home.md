@@ -24,6 +24,6 @@ Requirements
 - Controller
 - Unity, 3D Models
 
-outline of the planned implementation 
+outline of the planned implementation (standard usecase)
 - interaction techniques: menu, moving the controller, click
 
