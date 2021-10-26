@@ -24,9 +24,9 @@ references:
 - https://www.nytimes.com/2021/10/15/realestate/outdoor-space-nyc-apartments.html
 
 ### Outcome
-- relaxing game
-- VR Unity game
-
+- relaxing VR Unity game
+- As soon as the player puts on a VR headset he/she experiences a beautiful, green landscape. A menu provides the option to plant seeds. To watch the flowers grow, the player needs to water the seedlings. 
+- Certain plants attract certain animals which the player can interact with. Colourful Flowers for example lure bees and butterflies. If the player gets too close, they get into a defensive stance or run away.
 
 ### Requirements
 #### Hardware: <br>
