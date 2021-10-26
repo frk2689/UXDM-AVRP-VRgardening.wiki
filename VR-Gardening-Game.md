@@ -10,9 +10,19 @@ Other features that could be added later are choosing the weather and different 
 ![Stardew Valley](https://www.stardewvalley.net/wp-content/uploads/2018/12/1_1screenshot15.png)
 
 ### Motivation 
+Gardening gains more and more popularity and is considered the most popular leisure activity in Germany. People love to see their plants grow and flourish. They enjoy the relaxing atmosphere of their own little oasis they created. Gardeners admire how each season changes the personality and add a different splash of color to their landscape. Even in New York City a garden is considered pure luxury. 
+<br> <br>
+But in Germany 34 Million people don't own a garden. While high-rise districts provide efficient living-space, there's no room for individual gardening. 
+
 - creating a relaxing game where players can take care of plants and grow flowers 
 - not everyone has the space for a garden
 - games like Animal Crossing, Stardew Valley are already very popular and could be even more successful in a VR environment
+
+references: 
+- https://de.statista.com/statistik/daten/studie/171168/umfrage/haeufig-betriebene-freizeitaktivitaeten/
+- https://de.statista.com/statistik/daten/studie/171446/umfrage/besitz-eines-gartens/
+- https://de.statista.com/statistik/daten/studie/720656/umfrage/umfrage-unter-gartenbesitzern-zur-motivation-am-gaertnern/
+- https://www.nytimes.com/2021/10/15/realestate/outdoor-space-nyc-apartments.html
 
 ### Outcome
 - relaxing game
