@@ -42,5 +42,5 @@ references:
 - walking 
 
 ### Outline of the planned implementation <br>
-![standard use case](https://imgur.com/215IYU0)
+![standard use case](https://i.imgur.com/215IYU0.jpg)
 
