@@ -12,7 +12,9 @@ Other features that could be added later are choosing the weather and different 
 ### Motivation 
 Gardening gains more and more popularity and is considered the most popular leisure activity in Germany. People love to see their plants grow and flourish. They enjoy the relaxing atmosphere of their own little oasis they created. Gardeners admire how each season changes the personality and add a different splash of color to their landscape. Even in New York City a garden is considered pure luxury. 
 <br> <br>
-But in Germany 34 Million people don't own a garden. While high-rise districts provide efficient living-space, there's no room for individual gardening. 
+But in Germany 34 Million people don't own a garden. While high-rise districts provide efficient living-space, there's no room for individual landscaping and gardening. <br>
+![Hochhaussiedlung](https://media01.stockfood.com/largepreviews/MjE3ODA4Mjk0MA==/70260740-Europa-Deutschland-Berlin-Hauptstadt-Landeshauptstadt-DDR-Plattenbauten-an-der-Leipziger-Strasse.jpg)
+
 
 - creating a relaxing game where players can take care of plants and grow flowers 
 - not everyone has the space for a garden
