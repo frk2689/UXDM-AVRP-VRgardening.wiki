@@ -14,7 +14,7 @@ Gardening gains more and more popularity and is considered the most popular leis
 <br> <br>
 But in Germany 34 Million people don't own a garden. While high-rise districts provide efficient living-space, there's no room for individual landscaping and gardening. <br>
 ![Hochhaussiedlung](https://media01.stockfood.com/largepreviews/MjE3ODA4Mjk0MA==/70260740-Europa-Deutschland-Berlin-Hauptstadt-Landeshauptstadt-DDR-Plattenbauten-an-der-Leipziger-Strasse.jpg) <br>
-With virtual environments gardening gets reality even on the top of skyscrapers. Games like Animal Crossing have been popular ever since. In combination with VR it will be even more successful. With the power of Virtual Reality everybody can enjoy the immersive experience of gardening. 
+With virtual environments gardening gets reality even on the top of skyscrapers. Games like Animal Crossing have been popular ever since. In combination with VR it will be even more successful. With the power of Virtual Reality everybody can enjoy the immersive experience of growing plants and flowers. 
 <br> <br>
 references: 
 - https://de.statista.com/statistik/daten/studie/171168/umfrage/haeufig-betriebene-freizeitaktivitaeten/
