@@ -27,6 +27,10 @@ references:
 - As soon as the player puts on a VR headset he/she experiences a beautiful, green landscape. A menu provides the option to plant seeds. To watch the flowers grow, the player needs to water the seedlings. 
 - Certain plants attract certain animals which the player can interact with. Colourful flowers for example lure bees and butterflies. If the player gets too close, they get into a defensive stance or run away. After levelling up, the player is eventually able to feed animals that visit the garden often.
 
+### Outline of the planned implementation <br>
+(storyboard) <br>
+![standard use case](https://i.imgur.com/215IYU0.jpg)
+
 ### Requirements
 #### Hardware: <br>
 - Oculus Rift S
@@ -41,7 +45,4 @@ references:
 - moving the controller (6DOF)
 - button press on the controller
 - walking 
-
-### Outline of the planned implementation <br>
-![standard use case](https://i.imgur.com/215IYU0.jpg)
 
