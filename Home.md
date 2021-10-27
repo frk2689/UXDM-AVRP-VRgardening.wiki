@@ -31,6 +31,7 @@ references:
 #### Hardware: <br>
 - Oculus Rift S
 - Controller
+- leap motion
 
 #### Software: <br>
 - Unity
