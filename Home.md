@@ -16,11 +16,6 @@ But in Germany 34 Million people don't own a garden. While high-rise districts p
 With virtual environments gardening gets reality even on the top of skyscrapers. Games like Animal Crossing have been popular ever since. In combination with VR it will be even more successful. With the power of Virtual Reality everybody can enjoy the immersive experience of Planting, nurturing, and growing plants and flowers. <br>
 ![VR experience](https://www.gamersdecide.com/sites/default/files/gg1.jpg)
 <br> <br>
-references: 
-- https://de.statista.com/statistik/daten/studie/171168/umfrage/haeufig-betriebene-freizeitaktivitaeten/
-- https://de.statista.com/statistik/daten/studie/171446/umfrage/besitz-eines-gartens/
-- https://de.statista.com/statistik/daten/studie/720656/umfrage/umfrage-unter-gartenbesitzern-zur-motivation-am-gaertnern/
-- https://www.nytimes.com/2021/10/15/realestate/outdoor-space-nyc-apartments.html
 
 ### Outcome
 - relaxing VR Unity game
@@ -46,3 +41,9 @@ references:
 - button press on the controller
 - walking 
 
+<br> <br>
+### References: 
+- https://de.statista.com/statistik/daten/studie/171168/umfrage/haeufig-betriebene-freizeitaktivitaeten/
+- https://de.statista.com/statistik/daten/studie/171446/umfrage/besitz-eines-gartens/
+- https://de.statista.com/statistik/daten/studie/720656/umfrage/umfrage-unter-gartenbesitzern-zur-motivation-am-gaertnern/
+- https://www.nytimes.com/2021/10/15/realestate/outdoor-space-nyc-apartments.html
