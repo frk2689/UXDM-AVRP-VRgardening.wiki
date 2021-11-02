@@ -43,7 +43,7 @@ With virtual environments gardening gets reality even on the top of skyscrapers.
 
 
 ### User Personas <br>
-![Persona 1](https://i.imgur.com/OB27jiY.jpg)
+![Persona 1](https://i.imgur.com/WoowdMI.jpg)
 ![Persona 2](https://i.imgur.com/xsccU4d.jpg)
 
 
