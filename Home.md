@@ -49,7 +49,7 @@ With virtual environments gardening gets reality even on the top of skyscrapers.
 
 ### User Stories <br>
 | User Story | Acceptance Criteria |
-| --- | --- |
+| ------ | --- |
 | As a \<description of user\> <br> I want \<functionality\> <br> so that \<benefit\>.| Given [how things begin] <br> when [action taken] <br> then [outcome of taking action].|
 | As a **player** <br> I want **intuitive controls** <br> so that **I can enjoy the game without having to focus on controls.** | Given that **user has to know the controls to play the game** <br> when **the controls are similar to the real life actions** <br> then **a player can have a more immersive experience.** |
 | As a **customer** <br> I want **fun interactions and interesting graphics** <br> so that **I can relax and have fun while playing.** | Given that **user has bought the game to relax** <br> when **they spend time in the game** <br> **the environment has to be relaxing and visually pleasing.** |
