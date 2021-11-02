@@ -41,7 +41,9 @@ With virtual environments gardening gets reality even on the top of skyscrapers.
 - button press on the controller
 - walking 
 
-###User Personas <br>
+### User Personas <br>
+![Persona 1](https://i.imgur.com/OB27jiY.jpg)
+![Persona 2](https://i.imgur.com/xsccU4d.jpg)
 
 
 <br> <br>
