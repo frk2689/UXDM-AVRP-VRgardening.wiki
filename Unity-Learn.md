@@ -2,4 +2,4 @@
 [VR Escape Room Tutorial](https://learn.unity.com/project/vr-beginner-the-escape-room?utm_source=youtube&utm_medium=social&utm_campaign=education_global_generalpromo_2020-03-10_youtube-video&utm_content=video)
 
 <br>
-[VR game in Unity for Oculus Rift - Setup, Hand Presence and Picking Up Items in 10 minutes](https://www.youtube.com/watch?v=8WHMwLn1Jj0)
+[VR Setup, Hand Presence and Picking Up Items in 10 minutes](https://www.youtube.com/watch?v=8WHMwLn1Jj0)
