@@ -13,8 +13,10 @@ _"You can either user a standardized questionnaire (e.g., SUS - System Usability
 
 ### Method
 * task-based observation with think aloud
-* task: Water the flower 
-* _Post-task-questionnaire?_ 
+* Task: Make the bedding plant grow
+* qualitative measures: gestures, expressions, comments, mood
+* quantitative measures: completion time of tasks
+* [Post-task-questionnaire (SUS) ?](https://docs.google.com/forms/d/e/1FAIpQLSd8lmSjs5f9_FwEVnDihODwBeIrbIjY5_T0vQtEE_vpi-nAig/viewform?usp=sf_link)
 
 # 10 Usability Heuristics
 * [10 Usability Heuristics Applied to Virtual Reality](https://www.nngroup.com/articles/usability-heuristics-virtual-reality/)
