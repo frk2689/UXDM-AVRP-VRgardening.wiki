@@ -10,6 +10,11 @@ _"You can either user a standardized questionnaire (e.g., SUS - System Usability
 * How interactable is the prototype?
 * Does it work as expected?
 
+### Method
+* task-based observation with think aloud
+* task: Water the flower
+* Post-task-questionnaire?
+
 ### 10 Usability Heuristics
 * [10 Usability Heuristics Applied to Virtual Reality](https://www.nngroup.com/articles/usability-heuristics-virtual-reality/)
 * [10 Usability Heuristics Applied to Video Games](https://www.nngroup.com/articles/usability-heuristics-applied-video-games/)
