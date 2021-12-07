@@ -12,22 +12,22 @@ _"You can either user a standardized questionnaire (e.g., SUS - System Usability
 
 ### Method
 * task-based observation with think aloud
-* task: Water the flower
-* Post-task-questionnaire?
+* task: Water the flower 
+* Post-task-questionnaire? 
 
 ### 10 Usability Heuristics
 * [10 Usability Heuristics Applied to Virtual Reality](https://www.nngroup.com/articles/usability-heuristics-virtual-reality/)
 * [10 Usability Heuristics Applied to Video Games](https://www.nngroup.com/articles/usability-heuristics-applied-video-games/)
 <br> <br>
-1. **Visibility of System Status:** Does the game always inform you about what is happening? Is feedback quick and clear?
+1. **Visibility of System Status:** Does the game always inform you about what is happening? Was feedback quick and clear?
 
 2. **Match between System and Real World:** Does the system use familiar concepts and vocabulary? Do technical terms and error codes remain hidden?
 
-3. **User Control and Freedom:** Do users have the possibility to leave dialogues and correct mistakes? Can actions be undone and repeated?
+3. **User Control and Freedom:** Do you have the possibility to leave dialogues and correct mistakes? Can actions be undone and repeated?
 
 4. **Consistency and Standards:** Do the same terms and actions have a consistent meaning in different contexts? Is the use of terms (e.g. in navigation) consistent across the platform?
 
-5. **Error Prevention:** Are typical errors prevented? Do users have to confirm the performance of critical actions?
+5. **Error Prevention:** Are typical errors prevented? Do you have to confirm the performance of critical actions?
 
 6. **Recognition Rather than Recall:** Is necessary information visible or easily accessible at any moment? Does information remain consistent in one place?
 
@@ -35,9 +35,9 @@ _"You can either user a standardized questionnaire (e.g., SUS - System Usability
 
 8. **Aesthetic and Minimalist design:** Do dialogues avoid irrelevant or rarely used information? Is important and unimportant information correctly weighted on the page? 
 
-9. **Help Users Recognize, Diagnose, and Recover from Errors:** Does the system help users to detect, diagnose and correct errors? Are error messages in simple language, do they clearly describe the problem and offer solutions?
+9. **Help Users Recognize, Diagnose, and Recover from Errors:** Does the system help you to detect, diagnose and correct errors? Are error messages in simple language, do they clearly describe the problem and offer solutions?
 
-10. **Help and Documentation:** Does the user need help to use the system and is it offered? Is the help easily searchable, focused on the user’s tasks and does it help with practical instructions?
+10. **Help and Documentation:** Does you need help to use the system and is it offered? Is the help easily searchable, focused on the user’s tasks and does it help with practical instructions? 
 
 
 
