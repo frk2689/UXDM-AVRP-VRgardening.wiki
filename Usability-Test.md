@@ -9,30 +9,29 @@ _"You can either user a standardized questionnaire (e.g., SUS - System Usability
 * How interactable is the prototype?
 * Does it work as expected?
 
-### Links
+### 10 10 Usability Heuristics
 * [10 Usability Heuristics Applied to Virtual Reality](https://www.nngroup.com/articles/usability-heuristics-virtual-reality/)
 * [10 Usability Heuristics Applied to Video Games](https://www.nngroup.com/articles/usability-heuristics-applied-video-games/)
+<br> <br>
+1. **Visibility of System Status:** Does the game always inform you about what is happening? Is feedback quick and clear?
 
-### Questions for 10 Heuristics of Usability scale
-**1. Visibility of System Status:** Does the game always inform you about what is happening? Is feedback quick and clear?
-<br>
-**2. Match between System and Real World:** Does the system use familiar concepts and vocabulary? Do technical terms and error codes remain hidden?
-<br>
-**3. User Control and Freedom:** Do users have the possibility to leave dialogues and correct mistakes? Can actions be undone and repeated?
-<br>
-**4. Consistency and Standards:** 
-<br>
-**5. Error Prevention:**
-<br>
-**6. Recognition Rather than Recall:**
-<br>
-**7. Flexibility and Efficiency of Use:**
-<br>
-**8. Aesthetic and Minimalist design:**
-<br>
-**9. Help Users Recognize, Diagnose, and Recover from Errors:**
-<br>
-**10. Help and Documentation:**
+2. **Match between System and Real World:** Does the system use familiar concepts and vocabulary? Do technical terms and error codes remain hidden?
+
+3. **User Control and Freedom:** Do users have the possibility to leave dialogues and correct mistakes? Can actions be undone and repeated?
+
+4. **Consistency and Standards:** Do the same terms and actions have a consistent meaning in different contexts? Is the use of terms (e.g. in navigation) consistent across the platform?
+
+5. **Error Prevention:** Are typical errors prevented? Do users have to confirm the performance of critical actions?
+
+6. **Recognition Rather than Recall:** Is necessary information visible or easily accessible at any moment? Does information remain consistent in one place?
+
+7. **Flexibility and Efficiency of Use:** Can experienced users reach their goal faster with shortcuts? Can frequently used functions be adapted or shortened?
+
+8. **Aesthetic and Minimalist design:** Do dialogues avoid irrelevant or rarely used information? Is important and unimportant information correctly weighted on the page? 
+
+9. **Help Users Recognize, Diagnose, and Recover from Errors:** Does the system help users to detect, diagnose and correct errors? Are error messages in simple language, do they clearly describe the problem and offer solutions?
+
+10. **Help and Documentation:** Does the user need help to use the system and is it offered? Is the help easily searchable, focused on the user’s tasks and does it help with practical instructions?
 
 
 
