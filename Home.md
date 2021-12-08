@@ -1,6 +1,7 @@
 ### Team
 Franziska Kroneck <br>
-Nancy Toth
+Nancy Toth <br>
+[link to google slides](https://docs.google.com/presentation/d/1QPcmJe6sbNfVw_SJJtcoL1A3JRZkxi1lv4XWc2cMJok/edit?usp=sharing)
 
 ### Idea
 A simple VR gardening game similar to Animal Crossing and Stardew Valley. The main task would be caring for plants. The player can choose which plants/flowers they want to plant, water them and watch them evolve. The game can be expanded with other tasks, such as: interacting with animals or NPCs, catching bugs, fishing. <br>
