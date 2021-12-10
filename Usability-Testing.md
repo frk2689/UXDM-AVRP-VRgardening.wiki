@@ -17,7 +17,30 @@ _"You can either user a standardized questionnaire (e.g., SUS - System Usability
 * Task: Make the bedding plant grow
 * qualitative measures: gestures, expressions, comments, mood
 * quantitative measures: completion time of tasks
-* [Post-task-questionnaire (SUS) ?](https://docs.google.com/forms/d/e/1FAIpQLSd8lmSjs5f9_FwEVnDihODwBeIrbIjY5_T0vQtEE_vpi-nAig/viewform?usp=sf_link)
+* [Post-task-questionnaire UEQ](https://forms.gle/q4iZLXZXFg5mWx48A)
+
+### Evaluation
+* 4 participants
+* average age:
+
+#### Likes
+* VR environment: low poly style, the night scene, campfire vibe, glowing flowers
+* simplicity of usage
+* fun game concept
+* walking using the thumbstick because the world is big
+
+#### Dislikes
+* starting point (didn't see the bucket, went to the river to get water)
+* watering can is pouring too early and when tipped to the side/backwards
+* walking is too fast
+* more plants with a slower growing animation
+
+#### Suggestions
+* adding animals that players can interact with
+
+#### Interaction
+![interaction](https://imgur.com/he248CJ)
+![working as expected](https://imgur.com/vl434Z0)
 
 # 10 Usability Heuristics
 * [10 Usability Heuristics Applied to Virtual Reality](https://www.nngroup.com/articles/usability-heuristics-virtual-reality/)
