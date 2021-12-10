@@ -17,7 +17,7 @@ _"You can either user a standardized questionnaire (e.g., SUS - System Usability
 * Task: Make the bedding plant grow
 * qualitative measures: gestures, expressions, comments, mood
 * quantitative measures: completion time of tasks
-* [Post-task-questionnaire UEQ](https://forms.gle/q4iZLXZXFg5mWx48A)
+* [Post-task-questionnaire UEQ short](https://forms.gle/q4iZLXZXFg5mWx48A)
 
 ### Evaluation
 * 4 participants
@@ -41,6 +41,10 @@ _"You can either user a standardized questionnaire (e.g., SUS - System Usability
 #### Interaction
 ![interaction](https://i.imgur.com/he248CJ.jpg)
 ![working as expected](https://i.imgur.com/vl434Z0.jpg)
+
+### UEQs
+Both pragmatic and hedonic quality have been evaluated as positive, however the prototype wasn't evaluated as especially inventive and is rather conventional and usual.
+![UEQs](https://i.imgur.com/hRVNeVn.jpg)
 
 # 10 Usability Heuristics
 * [10 Usability Heuristics Applied to Virtual Reality](https://www.nngroup.com/articles/usability-heuristics-virtual-reality/)
