@@ -43,7 +43,7 @@ _"You can either user a standardized questionnaire (e.g., SUS - System Usability
 ![working as expected](https://i.imgur.com/vl434Z0.jpg)
 
 ### UEQs
-Both pragmatic and hedonic quality have been evaluated as positive, however the prototype wasn't evaluated as especially inventive and is rather conventional and usual.
+Both pragmatic and hedonic quality have been evaluated as positive, however the prototype was described as conventional and usual and not especially inventive.
 ![UEQs](https://i.imgur.com/hRVNeVn.jpg)
 
 # 10 Usability Heuristics
