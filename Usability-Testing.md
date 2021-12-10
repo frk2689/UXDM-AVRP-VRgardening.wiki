@@ -4,7 +4,7 @@ user study: 12/08/2021 <br>
 upload of findings/results/next steps: 12/10/2021
 
 
-### Minimum questions:
+### Questions:
 * What does the user like/dislike? 
 * What should be changed and why?
 * How interactable is the prototype?
@@ -12,7 +12,7 @@ upload of findings/results/next steps: 12/10/2021
 
 ### Method
 * task-based observation with think aloud
-* Task: Make the bedding plant grow
+* task: Make the plant grow.
 * qualitative measures: gestures, expressions, comments, mood
 * quantitative measures: completion time of tasks
 * [Post-task-questionnaire UEQ short](https://forms.gle/q4iZLXZXFg5mWx48A)
