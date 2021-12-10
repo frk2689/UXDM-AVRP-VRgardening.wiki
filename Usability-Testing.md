@@ -39,8 +39,8 @@ _"You can either user a standardized questionnaire (e.g., SUS - System Usability
 * adding animals that players can interact with
 
 #### Interaction
-![interaction](https://imgur.com/he248CJ)
-![working as expected](https://imgur.com/vl434Z0)
+![interaction](https://i.imgur.com/he248CJ.jpg)
+![working as expected](https://i.imgur.com/vl434Z0.jpg)
 
 # 10 Usability Heuristics
 * [10 Usability Heuristics Applied to Virtual Reality](https://www.nngroup.com/articles/usability-heuristics-virtual-reality/)
