@@ -1,10 +1,9 @@
 [link to google slides](https://docs.google.com/presentation/d/1QPcmJe6sbNfVw_SJJtcoL1A3JRZkxi1lv4XWc2cMJok/edit?usp=sharing)
 <br>
-### Conduction
+### Study Conduction
  on 12/08/2021 <br>
 Upload of findings/results/next steps: 12/10/2021
-<br>
-_"You can either user a standardized questionnaire (e.g., SUS - System Usability Scale, UEQ-S - User Experience Questionnaire Short, among others), and/or create a custom questionnaire/interview guide."_
+
 
 ### Minimum questions:
 * What does the user like/dislike? 
