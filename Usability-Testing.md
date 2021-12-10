@@ -43,8 +43,12 @@ _"You can either user a standardized questionnaire (e.g., SUS - System Usability
 ![working as expected](https://i.imgur.com/vl434Z0.jpg)
 
 ### UEQs
-Both pragmatic and hedonic quality have been evaluated as positive, however the prototype was described as conventional and usual and not especially inventive.
+Both pragmatic and hedonic quality have been evaluated as positive. 
+The prototype was described as conventional and usual and not especially inventive.
 ![UEQs](https://i.imgur.com/hRVNeVn.jpg)
+
+Compared to the benchmark, the evaluation is in the positive range, however, due to the very small sample size these results can't be used to represent the true usability of the prototype.
+![UEQ benchmark](https://i.imgur.com/z5IedKQ.jpg)
 
 # 10 Usability Heuristics
 * [10 Usability Heuristics Applied to Virtual Reality](https://www.nngroup.com/articles/usability-heuristics-virtual-reality/)
