@@ -1,8 +1,7 @@
 [link to google slides](https://docs.google.com/presentation/d/1QPcmJe6sbNfVw_SJJtcoL1A3JRZkxi1lv4XWc2cMJok/edit?usp=sharing)
 <br>
-### Study Conduction
- on 12/08/2021 <br>
-Upload of findings/results/next steps: 12/10/2021
+user study: 12/08/2021 <br>
+upload of findings/results/next steps: 12/10/2021
 
 
 ### Minimum questions:
