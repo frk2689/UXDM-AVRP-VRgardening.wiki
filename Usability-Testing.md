@@ -20,7 +20,7 @@ _"You can either user a standardized questionnaire (e.g., SUS - System Usability
 * [Post-task-questionnaire UEQ short](https://forms.gle/q4iZLXZXFg5mWx48A)
 
 ### Evaluation
-* 4 participants
+* 4 participants (3 female, 1 male)
 * average age:
 
 #### Likes
