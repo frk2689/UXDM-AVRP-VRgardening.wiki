@@ -39,4 +39,4 @@ https://docs.google.com/presentation/d/1QPcmJe6sbNfVw_SJJtcoL1A3JRZkxi1lv4XWc2cM
 
 9. **Help Users Recognize, Diagnose, and Recover from Errors:** Does the system help you to detect, diagnose and correct errors? Are error messages in simple language, do they clearly describe the problem and offer solutions?
 
-10. **Help and Documentation:** Does you need help to use the system and is it offered? Is the help easily searchable, focused on the user’s tasks and does it help with practical instructions? 
+10. **Help and Documentation:** Do you need help to use the system and is it offered? Is the help easily searchable, focused on the user’s tasks and does it help with practical instructions? 
