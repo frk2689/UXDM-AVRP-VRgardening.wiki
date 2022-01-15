@@ -16,6 +16,8 @@ https://docs.google.com/presentation/d/1QPcmJe6sbNfVw_SJJtcoL1A3JRZkxi1lv4XWc2cM
 - https://de.statista.com/statistik/daten/studie/171446/umfrage/besitz-eines-gartens/
 - https://de.statista.com/statistik/daten/studie/720656/umfrage/umfrage-unter-gartenbesitzern-zur-motivation-am-gaertnern/
 - https://www.nytimes.com/2021/10/15/realestate/outdoor-space-nyc-apartments.html
+- https://www.badische-zeitung.de/warum-in-deutschland-das-gaertnern-wieder-sehr-beliebt-ist--104216369.html
+
 
 ### 10 Usability Heuristics
 * [10 Usability Heuristics Applied to Virtual Reality](https://www.nngroup.com/articles/usability-heuristics-virtual-reality/)
